@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="Penerbitan dan verifikasi surat akademik STMIK IKMI Cirebon" />
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <title>Veridoc</title>
+    <script>
+      // Before the first paint, so the page never flashes in the wrong theme.
+      {
+        let t = null;
+        try { t = localStorage.getItem('veridoc.tema'); } catch {}
+        document.documentElement.dataset.theme = t === 'dark' || t === 'light' ? t : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
